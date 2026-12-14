@@ -1,8 +1,8 @@
 ---
 layout: page
 title:  'Mentors and Project Descriptions'
-year: 2026
-quarter: autumn
+year: 2027
+quarter: winter
 ---
 
 <hr>
