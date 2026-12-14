@@ -3,17 +3,17 @@ layout: default
 title:  'Apply to DRP'
 ---
 
-## Applications are closed.
+<!-- ## Applications are closed. -->
 
-<!--[Apply to the Autumn 2026 DRP by filling out this form.](https://docs.google.com/forms/d/e/1FAIpQLSeIZnc8Pog4pcUFwaBNl8kGVxEwQvi1nfghmIv9zzH_xaHXQA/viewform?usp=publish-editor)-->
+[Apply to the Winter 2027 DRP by filling out this form (closes 11:59pm on December 23rd, 2026)](https://docs.google.com/forms/d/e/1FAIpQLSfATpJzS_I8p8zeOqm9OIVZAmArySX5s4SJrQWfRAyGxnGyFA/viewform?usp=publish-editor)
 
 <!--Applications for Autumn 2026 will open around September 18th (plus or minus a few days), and will close September 27th (plus or minus a few days).-->
+<!-- 
+Applications will open for Winter 2027 approximately 2-3 weeks before the beginning of the quarter. -->
 
-Applications will open for Winter 2027 approximately 2-3 weeks before the beginning of the quarter.
+[Fill out this form to receive reminder emails when the DRP application opens up for the Spring 2027 quarter.](https://docs.google.com/forms/d/e/1FAIpQLSeb_M9H7lpFRvxkKqmlbo2VFMo_0NlieqMWBZbehG-2-KUG9A/viewform?usp=publish-editor)
 
-[Fill out this form to receive reminder emails when the DRP application opens up for the Winter 2027 and Spring 2027 quarters.](https://docs.google.com/forms/d/e/1FAIpQLSeb_M9H7lpFRvxkKqmlbo2VFMo_0NlieqMWBZbehG-2-KUG9A/viewform?usp=publish-editor)
-
-*Note that for both forms above, you must be signed into your UW email to fill out the form.*
+*To fill out the above forms, you must be signed into your UW email.*
 
 <!-- Winter 2025 DRP applications will open up approximately 2-3 weeks before the start of the Winter 2025 quarter. -->
 
