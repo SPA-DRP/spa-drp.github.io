@@ -3,7 +3,7 @@ layout: default
 title:  'Apply to DRP'
 ---
 
-<!-- ## Applications are closed. -->
+## Applications for Winter 2027 are open!
 
 [Apply to the Winter 2027 DRP by filling out this form (closes 11:59pm on December 23rd, 2026)](https://docs.google.com/forms/d/e/1FAIpQLSfATpJzS_I8p8zeOqm9OIVZAmArySX5s4SJrQWfRAyGxnGyFA/viewform?usp=publish-editor)
 
